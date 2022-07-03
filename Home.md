@@ -12,5 +12,5 @@ Welcome to the CardiacRecord wiki!
    </tr>
 </table>
 
-* [Project Problem Description](https://github.com/faiyazsadi/CardiacRecord/wiki/About)
+* [Project Problem Description](https://github.com/MdNajibHasan/CardiacRecord/wiki/About)
 * [Final Product Video Demo]()
